@@ -1,0 +1,3 @@
+/promql-formatter
+*.wasm
+/docs/superpowers/
